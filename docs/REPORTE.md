@@ -10,7 +10,7 @@
 | **Profesor(es)** | Muñoz Quintero Dante Adolfo |
 | **Integrantes** | Montoya Luna Victor Jonathan (Líder Modelado y Análisis) · De la Vega Francisco Alejandro (Implementación) · Del Ángel Enríquez Oscar (Optimización y Agente) · Rodriguez Monroy Julio Armando (Experimentación y Sostenibilidad) |
 | **Problemática Elegida** | Opción B — Asignación de recursos limitados a un conjunto de tareas o paquetes (Mochila 0/1) |
-| **Repositorio** | [https://github.com/organizacion-o-equipo/producto-integrador] |
+| **Repositorio** | [(https://github.com/System-out-println-the-engineer/producto-integrador.git)] |
 | **Fecha** | Noviembre 2026 |
 
 ---
